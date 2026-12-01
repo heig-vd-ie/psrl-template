@@ -50,12 +50,18 @@ soon as `uv` is on the `PATH`.
 git clone git@github.com:heig-vd-ie/<your-project>.git
 cd <your-project>
 make install-all
-make venv-activate
+source .venv/bin/activate
 ```
 
 `make install-all` installs a managed CPython 3.12 (`~/.local/share/uv/python`, nothing
 system-wide), writes `.python-version`, creates `.venv`, runs `uv sync --extra dev` and
 installs the `nbstripout` + `pre-commit` git hooks.
+
+> [!IMPORTANT]
+> On macOS, activate with `source .venv/bin/activate` (keeps your zsh prompt, leave with
+> `deactivate`). Avoid `make venv-activate` here: it opens a **bash** subshell, so your
+> prompt turns into `bash-3.2$` — the venv is active, but to get back out you type `exit`,
+> not `deactivate`.
 
 ## Step 5: Jupyter kernel (manual, optional)
 
