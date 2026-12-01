@@ -39,18 +39,12 @@ This repository provides a clean starting point with standard tooling for Python
 2. Name your project, pick the owner and visibility, and create it.  
 3. Clone your new repository locally and follow the [installation guide](docs/install/README.md).
 
-On the first push to `main`, a one-time GitHub Actions workflow fills in your project name
-and author, resets the changelog, strips this template scaffolding (the badge and this
-section), removes the group reference docs (`docs/best-practices/`, the install guides
-stay), commits the result, and then removes itself. Make sure **Actions** is enabled for
-the new repository — it is by default.
+On the first push to `main`, a one-time GitHub Actions workflow fills in your project name and author, resets the changelog, strips this template scaffolding (the badge and this section), removes the group reference docs (`docs/best-practices/`, the install guides stay), commits the result, and then removes itself. Make sure **Actions** is enabled for the new repository — it is by default.
 
 ---
 
 ## Installation & Setup (Replace this section)
 
-`make install-all` sets the project up the same way on macOS, Linux and WSL. See
-[`docs/install/`](docs/install/README.md) for prerequisites, the day-to-day commands,
-and the pre-commit hooks & CI.
+`make install-all` sets the project up the same way on macOS, Linux and WSL. See [`docs/install/`](docs/install/README.md) for prerequisites, the day-to-day commands, and the pre-commit hooks & CI.
 
 For recommended Git and Python best practices, refer to [here](docs/best-practices/README.md).
