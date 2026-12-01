@@ -33,13 +33,17 @@ This repository provides a clean starting point with standard tooling for Python
 
 ---
 
-## How to Run (Replace this section)
+## Using this template (Replace this section)
 
-1. Click **“Use this template”** on the GitHub page.  
-2. Select **“Create new repository”**, name your project, and choose where to host it.  
-3. Clone your new repository locally.
+1. On this repository's GitHub page, click **“Use this template” → “Create a new repository”**.  
+2. Name your project, pick the owner and visibility, and create it.  
+3. Clone your new repository locally and follow the [installation guide](docs/install/README.md).
 
-On the first push, a one-time workflow fills in your project name and author, resets the changelog, strips this template scaffolding, removes the group reference docs (`docs/best-practices/`, the install guides stay), and then removes itself.
+On the first push to `main`, a one-time GitHub Actions workflow fills in your project name
+and author, resets the changelog, strips this template scaffolding (the badge and this
+section), removes the group reference docs (`docs/best-practices/`, the install guides
+stay), commits the result, and then removes itself. Make sure **Actions** is enabled for
+the new repository — it is by default.
 
 ---
 

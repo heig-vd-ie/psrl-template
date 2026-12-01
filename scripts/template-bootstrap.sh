@@ -9,16 +9,18 @@ AUTHOR="${AUTHOR:?AUTHOR is required}"                     # creator's GitHub lo
 EMAIL="${EMAIL:-${AUTHOR}@users.noreply.github.com}"
 TODAY="$(date +%Y-%m-%d)"
 
-# README: remove the template badge, set the title and author, strip the template
-# markers, and drop the "How to Run" (Use this template) section, now irrelevant.
+# README: remove the template badge (and the blank lines it leaves at the top, so the
+# title is back on line 1), set the title and author, strip the template markers, and
+# drop the "Using this template" section, now irrelevant.
 sed -i '/<!-- template-badge:start -->/,/<!-- template-badge:end -->/d' README.md
+sed -i '/./,$!d' README.md
 sed -i \
   -e "1s|^# .*|# ${PROJECT_NAME}|" \
   -e "s|^Author:.*|Author: ${AUTHOR}|" \
   -e "s| (Replace this section)||g" \
   -e "s| (Replace the name)||g" \
   README.md
-sed -i "/^## How to Run/,/^---$/d" README.md
+sed -i "/^## Using this template/,/^---$/d" README.md
 
 # pyproject.toml: package name and author.
 sed -i \
